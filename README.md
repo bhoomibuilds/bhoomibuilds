@@ -82,7 +82,7 @@ Benchmarked zero-shot foundation models against a trained ConvLSTM over a 60×48
 ## 🌐 Connect
 
 <p align="center">
-  <a href="mailto:bhoomikameka@example.com">
+  <a href="mailto:bhoomikameka428@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://linkedin.com/in/bhoomika-meka">
