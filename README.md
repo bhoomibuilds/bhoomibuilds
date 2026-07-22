@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-🎓 B.Tech CSE · ICFAI Foundation for Higher Education (IFHE) · Batch 2026  
+🎓 Integrated M.Sc. Computer Science · Central University of Rajasthan · Batch 2021-2026  
 🏛️ Research Intern @ **INCOIS** (Indian National Centre for Ocean Information Services)  
 🌊 Focused on **AI for Oceanography** — sea surface temperature forecasting, deep learning for remote sensing  
 💡 Passionate about applying **foundation models** (Moirai, Chronos, Granite) to real-world scientific problems
