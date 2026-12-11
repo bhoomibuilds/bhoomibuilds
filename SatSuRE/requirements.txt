@@ -1,0 +1,18 @@
+# Core Deep Learning & Distributed Training
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Scientific Computing & Array Processing
+numpy>=1.24.0,<2.0.0
+scipy>=1.10.0
+
+# Oceanographic NetCDF Data Handling
+xarray>=2023.6.0
+netCDF4>=1.6.4
+h5netcdf>=1.2.0
+
+# Evaluation Metrics (PSNR, SSIM)
+scikit-image>=0.21.0
+
+# Visualization & Plotting
+matplotlib>=3.7.0
